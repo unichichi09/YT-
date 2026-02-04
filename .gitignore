@@ -1,0 +1,29 @@
+# YT太郎 .gitignore
+
+# 機密情報を含む可能性のある知見ファイル
+# チームで共有する場合は、この行をコメントアウトしてください
+# knowledge/**/*.md
+
+# ただし、READMEは常にコミット
+!knowledge/**/README.md
+
+# 個人用メモ・下書き
+knowledge/**/*_draft.md
+knowledge/**/*_private.md
+
+# システムファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタ設定
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ログ・一時ファイル
+*.log
+*.tmp
+.cache/
